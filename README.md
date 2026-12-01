@@ -9,9 +9,17 @@
 
 ## ⛏ 사용한 기술
 
-![Java 11](https://img.shields.io/badge/Java-11-ED8B00) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-6DB33F) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F) ![JPA](https://img.shields.io/badge/JPA-Hibernate-59666C) ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1) ![Redis](https://img.shields.io/badge/Redis-Sorted_Set-DC382D) ![WebSocket](https://img.shields.io/badge/WebSocket-STOMP-010101) ![JWT](https://img.shields.io/badge/JWT-Authentication-000000) ![AWS EC2](https://img.shields.io/badge/AWS-EC2-FF9900)
-
-Java 11 · Spring Boot · Spring Security · Spring Data JPA · Redis · WebSocket(STOMP)
+![Java 11](https://img.shields.io/badge/Java-11-ED8B00) 
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-6DB33F) 
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F) 
+![JPA](https://img.shields.io/badge/JPA-Hibernate-59666C) 
+![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1) 
+![Redis](https://img.shields.io/badge/Redis-Sorted_Set-DC382D) 
+![WebSocket](https://img.shields.io/badge/WebSocket-STOMP-010101) 
+![JWT](https://img.shields.io/badge/JWT-Authentication-000000) 
+![AWS EC2](https://img.shields.io/badge/AWS-EC2-FF9900)
+![SMTP](https://img.shields.io/badge/SMTP-#FFFF66)
+![IntelliJ](https://img.shields.io/badge/IntelliJ-#191A1B)
 
 ## 배경과 목적
 
