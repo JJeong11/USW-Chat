@@ -9,6 +9,8 @@
 
 ## ⛏ 사용한 기술
 
+![Java 11](https://img.shields.io/badge/Java-11-ED8B00) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-6DB33F) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F) ![JPA](https://img.shields.io/badge/JPA-Hibernate-59666C) ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1) ![Redis](https://img.shields.io/badge/Redis-Sorted_Set-DC382D) ![WebSocket](https://img.shields.io/badge/WebSocket-STOMP-010101) ![JWT](https://img.shields.io/badge/JWT-Authentication-000000) ![AWS EC2](https://img.shields.io/badge/AWS-EC2-FF9900)
+
 Java 11 · Spring Boot · Spring Security · Spring Data JPA · Redis · WebSocket(STOMP)
 
 ## 배경과 목적
@@ -62,3 +64,4 @@ Java 11 · Spring Boot · Spring Security · Spring Data JPA · Redis · WebSock
 1. 실시간 기능은 성공 경로보다 상태 전이와 실패 조건을 먼저 설계해야 합니다.
 
 2. JPA는 트랜잭션과 영속성 컨텍스트를 함께 이해해야 안정적으로 사용할 수 있다.
+
