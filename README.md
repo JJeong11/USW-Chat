@@ -18,8 +18,8 @@
 ![WebSocket](https://img.shields.io/badge/WebSocket-STOMP-010101) 
 ![JWT](https://img.shields.io/badge/JWT-Authentication-000000) 
 ![AWS EC2](https://img.shields.io/badge/AWS-EC2-FF9900)
-![SMTP](https://img.shields.io/badge/SMTP-FFFF66)
-![IntelliJ](https://img.shields.io/badge/IntelliJ-191A1B)
+![JavaMailSender](https://img.shields.io/badge/JavaMailSender-SMTP-FFFF66)
+![IDE](https://img.shields.io/badge/IDE-IntelliJ-191A1B)
 
 ## 배경과 목적
 
